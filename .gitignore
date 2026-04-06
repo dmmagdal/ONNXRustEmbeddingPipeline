@@ -1,0 +1,10 @@
+# General files/folders.
+**/.DS_Store
+**/__pycache__/
+.vscode/
+
+# Model download folders.
+bert*/
+distilbert*/
+google*/
+sentence-transformers*/
